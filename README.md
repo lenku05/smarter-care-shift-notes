@@ -6,6 +6,8 @@ A business analysis project by Allan Mpaa, 29 December 2026. It proposes a chang
 
 ## Summary
 
+**Value proposition.** For home carers who write a note after every visit, smarter shift notes would fill in what the care app already knows and turn a few spoken words into a clear draft. Carers would get more time for the people they support, and managers would get more complete records. The carer still checks and approves every note.
+
 Carers could get back an estimated 245 hours every 4 weeks if each visit note took 2.5 minutes less to write. The proposed service fills in what the care app already knows, lets the carer speak the rest, and uses AI to draft a note that the carer checks and approves.
 
 The recommendation is a small pilot in three steps: prefill first, then voice input, then AI drafting. The 2.5 minutes is an assumption that has not been timed, so the pilot’s first job is to test it.
@@ -106,6 +108,17 @@ Eight of the twelve draft requirements are musts, and most of those protect the 
 
 ## Stage 7: Benefits
 
+Each group would gain something different, and the pilot tests each benefit.
+
+| Who | Expected benefit | How the pilot would show it |
+| --- | --- | --- |
+| Carers | About 2.5 minutes back per visit, or 17.5 minutes a shift | Timed notes, before and after |
+| Clients and families | A carer who is less rushed, and notes that reflect their care | Client feedback question |
+| Care coordinators | Fewer gaps to chase | Completeness checklist |
+| Registered Manager | More complete records to support CQC compliance | Completeness checklist and weekly sample |
+
+### How the 245 hours is worked out
+
 The estimate is 245 carer hours every 4 weeks, from 5,880 visit notes that each take 2.5 minutes less.
 
 ```math
@@ -164,10 +177,10 @@ The biggest risk is a wrong detail reaching a care record, so every safeguard st
 
 A 10-week study with six volunteer carers would show whether the 2.5 minutes is real. The group size, timings and targets below are proposals for the Registered Manager to agree.
 
-1. **Baseline, 2 weeks.** Time notes as they are written now and score a sample for completeness.
+1. **Baseline, 2 weeks.** Time notes as they are written now and score a sample for completeness. Ask clients the feedback question.
 2. **Prefill, 2 weeks.** Switch on prefill and repeat the timing.
 3. **Voice input, 2 weeks.** Add voice for carers and clients who agree.
-4. **AI drafting, 4 weeks.** Add AI drafts, with a coordinator checking a weekly sample.
+4. **AI drafting, 4 weeks.** Add AI drafts, with a coordinator checking a weekly sample. Ask clients the feedback question again at the end.
 
 At the end of each step, the manager decides whether to continue, change or stop.
 
@@ -178,6 +191,7 @@ At the end of each step, the manager decides whether to continue, change or stop
 | Saved notes containing an invented detail | 0 | Weekly sample check |
 | Notes written with the new service | At least 75% | App report |
 | Pilot carers who want to keep it | At least 5 of 6 | End-of-pilot survey |
+| Clients who say their carer had enough time for them | No lower than baseline | Feedback question: “Did your carer have enough time for you today?” |
 
 ### Next steps
 
